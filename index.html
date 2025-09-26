@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>My School</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome (icons) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header class="site-header">
+    <div class="nav-inner">
+      <div class="brand">
+        <img src="./images/logo.jpg" alt="logo" class="logo">
+        <div class="school-name">SKY ACADEMY</div>
+      </div>
+
+      <nav class="main-nav" id="mainNav">
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#achievements">Our achievement</a></li>
+          <li><a href="#know">Know Your School</a></li>
+          <li><a href="#contact">Contact Us</a></li>
+        </ul>
+      </nav>
+
+      <button class="nav-toggle" id="navToggle" aria-label="toggle menu">
+        <span class="hamburger"></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Home / Hero -->
+  <main>
+    <section id="home" class="hero">
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+       <h1 class="welcome-heading">Welcome to SKY ACADEMY</h1>
+        <p class="tagline">Shaping Future Leaders Since 2019</p>
+        <div class="hero-cta">
+          <button class="btn" id="learnMoreBtn">Let's Explore</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section about">
+      <div class="container">
+        <h2>About Us</h2>
+        <div class="about-grid">
+         <div class="history">
+  <h3>🙏 Our Motto 🙏</h3>
+  <p>
+    At <strong>Sky Academy</strong>, we stand on three strong pillars:
+    <b>Education, Discipline, and Values</b>.  
+  </p>
+  <ul>
+    <li>Education with purpose — helping children understand not just how to study, but why learning matters.</li>
+    <li>Discipline and values are the foundation; without them, true success cannot be achieved.</li>
+    <li>Children are like clay pots — shaped by the values, love, and respect we instill early.</li>
+    <li>Parents and teachers share equal responsibility in guiding children.</li>
+    <li>Your child is your greatest investment; give them time, attention, and care daily.</li>
+  </ul>
+  <p>
+    Together, we aim to nurture <em>educated, disciplined, and well-mannered future leaders</em>.
+  </p>
+  <p><strong>SKY ACADEMY, SHIVPUR, ARA</strong></p>
+</div>
+
+
+         <div class="principal">
+  <div class="principal-card">
+    <img src="./images/princ.jpg" alt="Principal photo" class="principal-photo">
+    <div class="principal-message">
+      <h4>Principal's Message</h4>
+      <p>
+        <em>
+          "At My School we encourage curiosity, compassion and creativity. We are committed 
+          to the holistic development of each child."
+        </em>
+      </p>
+    </div>
+  </div>
+</div>
+
+    </section>
+
+    <!-- Gallery -->
+    <!-- Gallery -->
+<section id="gallery" class="section gallery">
+  <div class="container">
+    <h2>Gallery</h2>
+
+    <!-- Event buttons -->
+    <div class="gallery-buttons">
+      <button onclick="showEvent('aug15')">15th August</button>
+      <button onclick="showEvent('jan26')">Annual Day</button>
+      <button onclick="showEvent('janmashtami')">Janmashtami</button>
+      <!-- <button onclick="showEvent('christmas')">Christmas</button> -->
+    </div>
+
+    <!-- Event: 15th August -->
+    <div class="event-gallery" id="aug15">
+      <h3>15th August</h3>
+      <div class="gallery-grid">
+        <div class="g-item"><img src="./images/IMG-20250923-WA0018.jpg" alt="15th August"></div>
+        <div class="g-item"><img src="./images/IMG-20250923-WA0019.jpg" alt="15th August"></div>
+        <div class="g-item"><img src="./images/IMG-20250923-WA0020.jpg" alt="15th August"></div>
+        <div class="g-item"><img src="./images/IMG-20250923-WA0021.jpg" alt="15th August"></div>
+        <div class="g-item"><img src="./images/IMG-20250923-WA0022.jpg" alt="15th August"></div>
+        <div class="g-item"><img src="./images/IMG-20250923-WA0023.jpg" alt="15th August"></div>
+        <div class="g-item"><img src="./images/IMG-20250923-WA0024.jpg" alt="15th August"></div>
+        <div class="g-item"><img src="./images/IMG-20250923-WA0025.jpg" alt="15th August"></div>
+        <div class="g-item"><img src="./images/IMG-20250923-WA0026.jpg" alt="15th August"></div>
+        <div class="g-item"><img src="./images/IMG-20250923-WA0026.jpg" alt="15th August"></div>
+        <div class="g-item"><img src="./images/IMG-20250923-WA0018.jpg" alt="15th August"></div>
+        <div class="g-item"><img src="./images/IMG-20250923-WA0021.jpg" alt="15th August"></div>
+      </div>
+    </div>
+
+    <!-- Event: 26th January -->
+    <div class="event-gallery" id="jan26" style="display:none">
+      <h3>Annual Day</h3>
+      <div class="gallery-grid">
+        <div class="g-item"><img src="./images/an_1.jpg" alt="26th January"></div>
+        <div class="g-item"><img src="./images/an_2.jpg" alt="26th January"></div>
+        <div class="g-item"><img src="./images/an_3.jpg" alt="26th January"></div>
+        <div class="g-item"><img src="./images/an_4.jpg" alt="26th January"></div>
+        <div class="g-item"><img src="./images/an_5.jpg" alt="26th January"></div>
+        <div class="g-item"><img src="./images/an_6.jpg" alt="26th January"></div>
+        <div class="g-item"><img src="./images/an_7.jpg" alt="26th January"></div>
+        <div class="g-item"><img src="./images/an_8.jpg" alt="26th January"></div>
+        <div class="g-item"><img src="./images/an_9.jpg" alt="26th January"></div>
+        <div class="g-item"><img src="./images/an_10.jpg" alt="26th January"></div>
+        <div class="g-item"><img src="./images/an_11.jpg" alt="26th January"></div>
+        <div class="g-item"><img src="./images/an_12.jpg" alt="26th January"></div>
+      </div>
+    </div>
+
+    <!-- Event: Janmashtami -->
+    <div class="event-gallery" id="janmashtami" style="display:none">
+      <h3>Janmashtami</h3>
+      <div class="gallery-grid">
+        <!-- <div class="g-item"><img src="https://www.facebook.com/photo.php?fbid=1204889961655009&set=pb.100064020491514.-2207520000&type=3" alt="Janmashtami"></div> -->
+        <div class="g-item"><img src="./images/IMG-20250923-WA0001.jpg" alt="Janmashtami"></div>
+        <div class="g-item"><img src="./images/IMG-20250923-WA0002.jpg" alt="Janmashtami"></div>
+        <div class="g-item"><img src="./images/IMG-20250923-WA0003.jpg" alt="Janmashtami"></div>
+        <div class="g-item"><img src="./images/IMG-20250923-WA0004.jpg" alt="Janmashtami"></div>
+        <div class="g-item"><img src="./images/IMG-20250923-WA0005.jpg" alt="Janmashtami"></div>
+        <div class="g-item"><img src="./images/IMG-20250923-WA0006.jpg" alt="Janmashtami"></div>
+        <div class="g-item"><img src="./images/IMG-20250923-WA0007.jpg" alt="Janmashtami"></div>
+        <div class="g-item"><img src="./images/IMG-20250923-WA0008.jpg" alt="Janmashtami"></div>
+        <div class="g-item"><img src="./images/IMG-20250923-WA0009.jpg" alt="Janmashtami"></div>
+        <div class="g-item"><img src="./images/IMG-20250923-WA0010.jpg" alt="Janmashtami"></div>
+        <div class="g-item"><img src="./images/IMG-20250923-WA0011.jpg" alt="Janmashtami"></div>
+        <div class="g-item"><img src="./images/IMG-20250923-WA0012.jpg" alt="Janmashtami"></div>
+      </div>
+    </div>
+
+    <!-- Event: Christmas -->
+    <!-- <div class="event-gallery" id="christmas" style="display:none">
+      <h3>Christmas</h3>
+      <div class="gallery-grid">
+        <div class="g-item"><img src="https://picsum.photos/seed/g1/600/400" alt="Christmas"></div>
+        <div class="g-item"><img src="https://picsum.photos/seed/g2/600/400" alt="Christmas"></div>
+        <div class="g-item"><img src="https://picsum.photos/seed/g3/600/400" alt="Christmas"></div>
+        <div class="g-item"><img src="https://picsum.photos/seed/g4/600/400" alt="Christmas"></div>
+        <div class="g-item"><img src="https://picsum.photos/seed/g5/600/400" alt="Christmas"></div>
+        <div class="g-item"><img src="https://picsum.photos/seed/g6/600/400" alt="Christmas"></div>
+        <div class="g-item"><img src="https://picsum.photos/seed/g7/600/400" alt="Christmas"></div>
+        <div class="g-item"><img src="https://picsum.photos/seed/g8/600/400" alt="Christmas"></div>
+        <div class="g-item"><img src="https://picsum.photos/seed/g9/600/400" alt="Christmas"></div>
+        <div class="g-item"><img src="https://picsum.photos/seed/g10/600/400" alt="Christmas"></div>
+      </div>
+    </div> -->
+
+  </div>
+</section>
+
+
+   <!-- ==========================
+     Achievements Section
+     ========================== -->
+<section id="achievements" class="section achievements">
+  <div class="container">
+    <h2>Our Achievements</h2>
+    <div class="achievements-grid">
+      <div class="achievement-card">
+        <img src="./images/award_3.jpg" alt="Achievement 1">
+        <p>Best School Award – District Education Board</p>
+      </div>
+      <div class="achievement-card">
+        <img src="./images/award_2.jpg" alt="Achievement 2">
+        <p>Best Principal Award - 2023</p>
+      </div>
+      <div class="achievement-card">
+        <img src="./images/award_1.jpg" alt="Achievement 3">
+        <p>School Participation Award for EK PED MAA KE NAAM </p>
+      </div>
+      <!-- <div class="achievement-card">
+        <img src="https://picsum.photos/300/200?award4" alt="Achievement 4">
+        <p>Community Service Recognition – Local NGO</p>
+      </div> -->
+    </div>
+  </div>
+</section>
+
+
+
+    <!-- Know Your School -->
+    <section id="know" class="section know">
+      <div class="container">
+        <h2>Know Your School</h2>
+
+        <!-- Stats / cards -->
+        <div class="facts-grid">
+          <div class="fact-card">
+            <div class="fact-number" id="studentsCount">350+</div>
+            <div class="fact-label">Students</div>
+          </div>
+          <div class="fact-card">
+            <div class="fact-number" id="teachersCount">15+</div>
+            <div class="fact-label">Teachers</div>
+          </div>
+          <div class="fact-card">
+            <div class="fact-number" id="yearsCount">7+</div>
+            <div class="fact-label">Years of Excellence</div>
+          </div>
+
+          <div class="fact-card">
+            <div class="fact-number" id="yearsCount">10+</div>
+            <div class="fact-label">Kids game</div>
+          </div>
+
+        </div>
+
+        <!-- Small interactive quiz (bonus) -->
+        <div class="quiz-section">
+          <h3>Quick Quiz: How well do you know SKY ACADEMY?</h3>
+          <div id="quizContainer" class="quiz-container">
+            <div id="quizQuestion" class="quiz-question">When was My School established?</div>
+            <div class="quiz-options">
+              <button class="quiz-opt" data-answer="1980">2019</button>
+              <button class="quiz-opt" data-answer="1990">2018</button>
+              <button class="quiz-opt" data-answer="2000">2017</button>
+            </div>
+            <div id="quizResult" class="quiz-result" aria-live="polite"></div>
+            <div class="quiz-controls">
+              <button id="nextQuiz" class="btn small">Next Question</button>
+              <button id="resetQuiz" class="btn small ghost" style="color: red;">Reset</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section contact">
+      <div class="container contact-grid">
+        <div class="contact-form-wrap">
+          <h2>Contact Us</h2>
+
+          <!-- contact form -->
+
+          <form id="contactForm" class="contact-form">
+            <label>
+              <span>Name</span>
+              <input type="text" name="name" id="name" placeholder="Your name" required>
+            </label>
+            <label>
+              <span>Email</span>
+              <input type="email" name="email" id="email" placeholder="you@example.com" required>
+            </label>
+            <label>
+              <span>Message</span>
+              <textarea name="message" id="message" placeholder="Your message" rows="5" required></textarea>
+            </label>
+
+            <div class="contact-actions">
+              <!-- On submit, we open mailto using JS to fill subject/body -->
+              <button type="submit" class="btn">Send Message</button>
+
+              <!-- Call Us (tel:) -->
+              <a class="btn ghost" id="callBtn" href="tel:+917367040337" style="color: blueviolet;"><i class="fa fa-phone"></i> Call Us</a>
+            </div>
+
+            <!-- Placeholder contact details -->
+            <div class="contact-details">
+              <p><strong>Phone:</strong> +91 7367040337</p>
+              <p><strong>Email:</strong> sky20162019@gmail.com</p>
+              <p><strong>Address:</strong> New Shivpur, Anand Nagar , Arrah</p>
+            </div>
+          </form>
+        </div>
+
+        <!-- Map embed -->
+        <div class="contact-map">
+          <h3>Find Us</h3>
+          <!-- Note: Replace the src with your school's Google Maps embed link if you have it -->
+          <iframe src="https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d3599.3263941708487!2d84.6828611!3d25.5608056!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zMjXCsDMzJzM4LjkiTiA4NMKwNDAnNTguMyJF!5e0!3m2!1sen!2sin!4v1758644785477!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="social">
+        <a href="https://www.facebook.com/sky20162019" aria-label="facebook" target="_blank"><i class="fab fa-facebook"></i></a>
+        <a href="https://www.instagram.com/sky_academy_2019?utm_source=qr&igsh=MWs5YzJqNXAyb3dsMw==" aria-label="instagram" target="_blank"><i class="fab fa-instagram"></i></a>
+      </div>
+      <p>© SKY ACADEMY . All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Script -->
+  <script src="script.js"></script>
+</body>
+</html>
